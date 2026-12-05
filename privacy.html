@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TT Uploader – Privacy Policy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <p><a href="index.html">← TT Uploader</a></p>
+  <h1>Privacy Policy</h1>
+  <p class="small">Effective date: 5 December 2026</p>
+
+  <h2>1. Data we receive from TikTok</h2>
+  <p>When an account owner authorizes TT Uploader, TikTok provides an access token, a refresh token,
+     the account's open_id and the list of granted permissions (user.info.basic, video.upload).
+     No other TikTok data is requested or stored: no videos, followers, messages, contacts or analytics.</p>
+
+  <h2>2. Purpose</h2>
+  <p>These tokens are used for one purpose only: uploading the app's generated videos as drafts to the
+     authorizing account's TikTok inbox and checking the upload status.</p>
+
+  <h2>3. Storage and security</h2>
+  <p>The refresh token is stored encrypted (AES via Fernet) in a private repository controlled by the
+     owner. Access tokens are only kept in memory while an upload runs. The app has no user database,
+     sets no cookies and uses no tracking or analytics.</p>
+
+  <h2>4. Sharing</h2>
+  <p>TikTok data is not sold or shared with anyone. The app runs on GitHub Actions (GitHub, Inc.).
+     Story text and voice are generated with Google's Gemini API; no TikTok data is sent to Google.</p>
+
+  <h2>5. Retention and deletion</h2>
+  <p>Tokens are kept until access is revoked. Revoke access in the TikTok app under Settings and privacy →
+     Security → Apps and services; the stored token then becomes useless and is deleted with the next update.</p>
+
+  <h2>6. Contact</h2>
+  <p><a href="https://github.com/{{GITHUB}}">github.com/{{GITHUB}}</a></p>
+</main>
+</body>
+</html>
